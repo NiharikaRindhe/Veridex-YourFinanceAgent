@@ -1,0 +1,19 @@
+# Python artifacts
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+data/
+*.db
+
+# Node / Next.js artifacts
+node_modules/
+.next/
+out/
+build/
+.next-env.d.ts
+
+# OS specific files
+.DS_Store
+Thumbs.db
